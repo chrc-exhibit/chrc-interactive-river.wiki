@@ -1,4 +1,4 @@
-# Creating and Editing Locations
+<h1>Locations</h1>
 
 > Locations are the main data element in the Interactive River digital experience. 
 
@@ -10,7 +10,7 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 <br>
 
-## Table of Contents
+<h2>Table of Contents</h2>
 
 - [Title](#title)
 - [Formatted Title](#formatted-title)
@@ -31,6 +31,7 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 - [Video](#video)
 - [Related Points](#related-points)
 
+---
 <br>
 
 ### Title
@@ -302,6 +303,8 @@ Each `Gallery` item has the following fields:
 * Most images should ideally be between 1280x720 and 1920x1080 pixels. 
 * The gallery view allows for zooming and panning very large images (eg. 1920x1080 pixels and larger), but be mindful that larger image files will take longer to download and load when using the client app. 
 * A 425x200 pixel thumbnail will be automatically generated for the sidebar.
+
+> **NOTE**: For the generated thumbnail, a focal point can be configured on any image asset through the [Asset Manager](./fieldtypes/#setting-a-focal-point).
 
 `Title/Caption` and `Attribution` are simple text fields, and are only visible in the gallery view.
 
