@@ -43,14 +43,12 @@ For larger values, the multi-line text field can be resized by clicking and drag
 <em>A multi-line plain text field</em>
 </p>
 
----
 <br>
 
 ## Number
 
 > TODO
 
----
 <br>
 
 ## Toggle
@@ -65,7 +63,6 @@ By default, the field has either an "On" or "Off" label next to the switch, but 
 <em>Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label.</em>
 </p>
 
----
 <br>
 
 ## Rich text
@@ -78,14 +75,12 @@ The rich text field allows you to easily create styled and properly formatted HT
 <em>Using the rich text field to create a styled blockquote.</em>
 </p>
 
----
 <br>
 
 ## Location
 
 > TODO
 
----
 <br>
 
 ## Asset
@@ -108,8 +103,6 @@ By default, the image will be cropped around its center, but in the event that t
 <em>Setting a focal point on a selected image asset.</em>
 </p>
 
-
----
 <br>
 
 ## Repeater
