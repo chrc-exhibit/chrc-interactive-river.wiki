@@ -1,13 +1,14 @@
+# Locations
+
 > Locations are the main data element in the Interactive River digital experience. 
 
-Each Location will show on the map as a marker which, when clicked, will open a sidebar to display the full content of the Location. Along with information about the site and it's history, a Location may be accompanied by multimedia attachments such as image and artifact galleries, audio recordings, and videos. Each Location may also include links to other related Locations.
+Each Location will show on the map as a marker which, when clicked, will open a sidebar to display the full content of the Location. Along with information about the site and its history, a Location may be accompanied by multimedia attachments such as image and artifact galleries, audio recordings, and videos. Each Location may also include links to other related Locations.
 
-<figure align="center">
-<img src="./assets/full-screen-location-min.jpg" width="658" />
-<figcaption><em></em></figcaption>
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" />
+</p>
 
-<h2>Data Entry</h2>
+## Data Entry
 
 - [Title](#title)
 - [Formatted Title](#formatted-title)
@@ -36,9 +37,9 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 `Title` is a required field, along with `Location` & `Category`.
 
-<figure align="center">
-<img src="./assets/title.jpg" width="677" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title.jpg?raw=true" width="677" />
+</p>
 
 ---
 <br>
@@ -55,9 +56,9 @@ Along with the `Title`, there is an optional `Formatted Title` for advanced user
 - If either the toggle is "Off" or the HTML text field is empty, the unformatted plain text `Title` will be used instead.
 - `Formatted Title` is only used in the header of the sidebar, any other occurrences of the location's title will use the unformatted plain text `Title`.
 
-<figure align="center">
-<img src="./assets/title_formatted.jpg" width="763" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title_formatted.jpg?raw=true" width="763" />
+</p>
 
 ---
 <br>
@@ -72,9 +73,9 @@ An optional subtitle.
 
 > **NOTE**: The location subtitle actually appears above the title.
 
-<figure align="center">
-<img src="./assets/subtitle.jpg" width="677" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/subtitle.jpg?raw=true" width="677" />
+</p>
 
 ---
 <br>
@@ -93,9 +94,9 @@ As well as determining the location's icon on the map, the selected category's t
 
 > **NOTE**: When a category has been selected, clicking the link icon next to the category's title will open the page to edit the selected category. To switch categories, click the "Link item" button below the category's title (see image below).
 
-<figure align="center">
-<img src="./assets/category.jpg" width="677" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true" width="677" />
+</p>
 
 ---
 <br>
@@ -110,9 +111,9 @@ For archaeological sites, enter the site's Borden Number.
 
 This data is not actually displayed anywhere in the client app, but does allow editors to search for locations by Borden Number.
 
-<figure align="center">
-<img src="./assets/borden.jpg" width="600"/>
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true" width="600"/>
+</p>
 
 ---
 <br>
@@ -127,10 +128,9 @@ Body content for the location sidebar.
 
 > **NOTE**: Some older entries may appear to have a larger font-size for the first paragraph when viewing in the rich-text editor. This is left-over from an earlier design and can be ignored.
 
-<figure align="center">
-<img src="./assets/content.jpg" width="960" />
-<figcaption><em></em></figcaption>
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true" width="960" />
+</p>
 
 Many of the locations have a specially formatted blockquote. To use this quote format:
 
@@ -138,10 +138,11 @@ Many of the locations have a specially formatted blockquote. To use this quote f
 2. Apply blockquote formatting by selecting both quote and source, then opening the editor's "Formats" dropdown menu and selecting "Blockquote"
 3. If the quote is attributed, select the attribution and this time select "Blockquote Citation" from the "Formats" dropdown menu.
 
-<figure align="center">
-<img src="./assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/>
-<figcaption><em>Using the rich text field to create a styled blockquote.</em></figcaption>
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true" width="480" alt="Demonstration of how to style a blockquote"/>
+<br>
+<em>Using the rich text field to create a styled blockquote.</em>
+</p>
 
 ---
 <br>
@@ -154,10 +155,11 @@ Many of the locations have a specially formatted blockquote. To use this quote f
 
 The `Location` is a required field, along with `Title` & `Category`. Enter a street address or city name, latitude & longitude coordinates, or drag the marker to the desired location.
 
-<figure align="center">
-<img src="./assets/map-drag-drop.gif" width="640" alt="Demonstration of how to manually reposition the location marker."/>
-<figcaption><em>Manually repositioning the location marker.</em></figcaption>
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/map-drag-drop.gif?raw=true" width="640" alt="Demonstration of how to manually reposition the location marker."/>
+<br>
+<em>Manually repositioning the location marker.</em>
+</p>
 
 > **NOTE**: Editors manually typing in coordinates will run into problems with an over-aggressive autocomplete for coordinates. It is highly recommended to copy-and-paste in properly formatted coordinates
 
@@ -183,9 +185,9 @@ There are a number of fields associated with setting & configuring the dates for
 
 Whether to show the location date in the sidebar & timeline of the client app. Also controls whether the other date fields are shown in the editor.
 
-<figure align="center">
-<img src="./assets/date_toggle.png" width="447" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true" width="447" />
+</p>
 
 <br>
 
@@ -205,9 +207,9 @@ If one of the date periods is selected, any custom date display data will be ign
 
 See also: [`Custom Date Range`](#custom-date-range), [`Custom Range Display`](#custom-range-display)
 
-<figure align="center">
-<img src="./assets/preset-periods.jpg" width="960" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true" width="960" />
+</p>
 
 <br>
 
@@ -226,9 +228,9 @@ Set a custom date range for this entry.
 
 See also: [`Custom Range Display`](#custom-range-display), [`Preset Period(s)`](#preset-periods)
 
-<figure align="center">
-<img src="./assets/custom-range.jpg" width="960" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true" width="960" />
+</p>
 
 <br>
 
@@ -245,9 +247,9 @@ Set custom date text in the sidebar for this entry.
 
 See also: [`Custom Date Range`](#custom-date-range), [`Preset Period(s)`](#preset-periods)
 
-<figure align="center">
-<img src="./assets/custom-range-display.jpg" width="960" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true" width="960" />
+</p>
 
 ---
 <br>
@@ -264,9 +266,9 @@ Set a featured header image for the sidebar.
 * Images larger than 425x295 and/or with a different aspect ratio will be resized and cropped to fit.
 * A decorative cutout is applied to the bottom edge of the image, so make sure there is no crucial information in the bottom corners of the image.
 
-<figure align="center">
-<img src="./assets/featured-image.jpg" width="959" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true" width="959" />
+</p>
 
 ---
 <br>
@@ -279,9 +281,9 @@ Set a featured header image for the sidebar.
 
 The `Gallery` is a repeater field, allowing the selection and configuration of multiple gallery items. Items are visible as a preview slideshow of thumbnails in the sidebar which - when clicked - opens a fullscreen image gallery view, allowing users to navigate through the full gallery.
 
-<figure align="center">
-<img src="./assets/gallery.jpg" width="874" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true" width="874" />
+</p>
 
 Each `Gallery` item has the following fields:
 
@@ -299,9 +301,9 @@ Each `Gallery` item has the following fields:
 
 `Title/Caption` and `Attribution` are simple text fields, and are only visible in the gallery view.
 
-<figure align="center">
-<img src="./assets/gallery-fields.jpg" width="1020" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true" width="1020" />
+</p>
 
 ---
 <br>
@@ -336,9 +338,9 @@ Unlike the `Gallery`:
 
 `Title` and `Description` are simple text fields, and are only visible in the gallery view.
 
-<figure align="center">
-<img src="./assets/artifacts-fields.jpg" width="1020" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true" width="1020" />
+</p>
 
 
 ---
@@ -417,9 +419,9 @@ Each `Related Points` item has the following fields:
 
 `Description` will show beneath the Location's title in the sidebar.
 
-<figure align="center">
-<img src="./assets/related.jpg" width="1008" />
-</figure>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true" width="1008" />
+</p>
 
 ---
 <br>
