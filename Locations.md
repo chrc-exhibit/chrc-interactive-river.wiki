@@ -1,4 +1,4 @@
-# Locations
+# Creating and Editing Locations
 
 > Locations are the main data element in the Interactive River digital experience. 
 
@@ -8,7 +8,9 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" />
 </p>
 
-## Data Entry
+<br>
+
+## Table of Contents
 
 - [Title](#title)
 - [Formatted Title](#formatted-title)
@@ -28,6 +30,8 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 - [Audio](#audio)
 - [Video](#video)
 - [Related Points](#related-points)
+
+<br>
 
 ### Title
 
