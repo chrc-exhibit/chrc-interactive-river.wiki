@@ -3,9 +3,9 @@
 > The Interactive River CMS uses several different fieldtypes to help gather and format data for the client application.
 
 <p align="center">
-<img src="./assets/field-anatomy.jpg" width="924">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/field-anatomy.jpg" width="924">
 <br>
-<em>Anatomy of a field.</em>
+<em>Basic anatomy of a field.</em>
 </p>
 
 <h2>Table of Contents</h2>
@@ -32,13 +32,13 @@ The single-line text field can be used to auto generate a "sluggified" version o
 For larger values, the multi-line text field can be resized by clicking and dragging on the resize handle.
 
 <p align="center">
-<img src="./assets/plain-text.jpg" width="460">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text.jpg" width="460">
 <br>
 <em>A single-line plain text field.</em>
 </p>
 
 <p align="center">
-<img src="./assets/plain-text-multi.jpg" width="460">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text-multi.jpg" width="460">
 <br>
 <em>A multi-line plain text field</em>
 </p>
@@ -60,7 +60,7 @@ Toggle fields are used for boolean (true/false) data.
 By default, the field has either an "On" or "Off" label next to the switch, but can be configured to show a custom text label instead.
 
 <p align="center">
-<img src="./assets/toggle.jpg" width="672">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg" width="672">
 <br>
 <em>Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label.</em>
 </p>
@@ -73,7 +73,7 @@ By default, the field has either an "On" or "Off" label next to the switch, but 
 The rich text field allows you to easily create styled and properly formatted HTML content, with an experience similar to a word-processor.
 
 <p align="center">
-<img src="./assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/>
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/>
 <br>
 <em>Using the rich text field to create a styled blockquote.</em>
 </p>
