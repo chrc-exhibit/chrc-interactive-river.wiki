@@ -1,7 +1,8 @@
 <h1>Fieldtypes</h1>
 
-> The Interactive River CMS uses several different fieldtypes to help gather and format data for the client application.
+The Interactive River CMS uses several different fieldtypes to help gather and format data for the client application.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/field-anatomy.jpg" width="924">
 <br>
@@ -31,12 +32,14 @@ The single-line text field can be used to auto generate a "sluggified" version o
 
 For larger values, the multi-line text field can be resized by clicking and dragging on the resize handle.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text.jpg" width="460">
 <br>
 <em>A single-line plain text field.</em>
 </p>
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text-multi.jpg" width="460">
 <br>
@@ -57,10 +60,11 @@ Toggle fields are used for boolean (true/false) data.
 
 By default, the field has either an "On" or "Off" label next to the switch, but can be configured to show a custom text label instead.
 
-<p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg" width="672">
 <br>
-<em>Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label.</em>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg" width="672" alt="Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label.">
+<br>
+<em>Left: off/<code>false</code> state. Center: on/<code>true</code> state. Right: custom label example</em>
 </p>
 
 <br>
@@ -69,6 +73,7 @@ By default, the field has either an "On" or "Off" label next to the switch, but 
 
 The rich text field allows you to easily create styled and properly formatted HTML content, with an experience similar to a word-processor.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/>
 <br>
@@ -97,6 +102,7 @@ By default, the image will be cropped around its center, but in the event that t
 2. Click anywhere on the image preview to set the focal point.
 3. Click "Save" to save your changes.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/focal-point.gif" width="480" alt="Setting a focal point in the Asset Manager (gif)"/>
 <br>
@@ -107,4 +113,22 @@ By default, the image will be cropped around its center, but in the event that t
 
 ## Repeater
 
-> TODO
+Repeater fields provide a neat solution for repeating content – think slides, team members, etc. This fieldtype acts as a parent to a set of sub fields which can be repeated again and again.
+
+Each item can have several sub-fields, and items can be reordered if necessary.
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-new.jpg" width="932"/>
+<br>
+<em>Left: an empty repeater field. Right: the layout of a repeater field item, showing sub-fields & item controls.</em>
+</p>
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-reorder.jpg" width="930"/>
+<br>
+<em>Left: a repeater field with 2 items, both collapsed. Right: the repeater field in "reorder" mode.</em>
+</p>
+
+
