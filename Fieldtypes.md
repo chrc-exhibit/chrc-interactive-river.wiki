@@ -117,7 +117,7 @@ The asset manager is quite powerful, featuring folders for organizing assets, se
 
 <br>
 <p align="center">
-<img src="<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg?raw=true">/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg" width="960"/></a>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg" width="960"/></a>
 <br>
 <em>The asset selection process [jpg].</em>
 </p>
