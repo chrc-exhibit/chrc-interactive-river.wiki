@@ -4,7 +4,7 @@ The Interactive River CMS uses several different fieldtypes to help gather and f
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/field-anatomy.jpg" width="924">
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/field-anatomy.jpg?raw=true" target="_blank"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/field-anatomy.jpg" width="924"></a>
 <br>
 <em>Basic anatomy of a field.</em>
 </p>
