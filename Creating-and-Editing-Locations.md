@@ -4,6 +4,7 @@
 
 Each Location will show on the map as a marker which, when clicked, will open a sidebar to display the full content of the Location. Along with information about the site and its history, a Location may be accompanied by multimedia attachments such as image and artifact galleries, audio recordings, and videos. Each Location may also include links to other related Locations.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" />
 </p>
@@ -41,11 +42,13 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 `Title` is a required field, along with `Location` & `Category`.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title.jpg?raw=true" width="677" />
+<br>
+<em>Location title input and output.</em>
 </p>
 
----
 <br>
 
 ### Formatted Title
@@ -60,11 +63,13 @@ Along with the `Title`, there is an optional `Formatted Title` for advanced user
 - If either the toggle is "Off" or the HTML text field is empty, the unformatted plain text `Title` will be used instead.
 - `Formatted Title` is only used in the header of the sidebar, any other occurrences of the location's title will use the unformatted plain text `Title`.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title_formatted.jpg?raw=true" width="763" />
+<br>
+<em>An example of using a non-breaking space (`&nbsp;`) to prevent an awkward line break.</em>
 </p>
 
----
 <br>
 
 ### Subtitle
@@ -75,13 +80,13 @@ Along with the `Title`, there is an optional `Formatted Title` for advanced user
 
 An optional subtitle.
 
-> **NOTE**: The location subtitle actually appears above the title.
-
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/subtitle.jpg?raw=true" width="677" />
+<br>
+<em>The location Subtitle actually appears above the title.</em>
 </p>
 
----
 <br>
 
 ### Category
@@ -98,11 +103,11 @@ As well as determining the location's icon on the map, the selected category's t
 
 > **NOTE**: When a category has been selected, clicking the link icon next to the category's title will open the page to edit the selected category. To switch categories, click the "Link item" button below the category's title (see image below).
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true" width="677" />
 </p>
 
----
 <br>
 
 ### Borden Number
@@ -113,13 +118,13 @@ As well as determining the location's icon on the map, the selected category's t
 
 For archaeological sites, enter the site's Borden Number.
 
-This data is not actually displayed anywhere in the client app, but does allow editors to search for locations by Borden Number.
+> **NOTE:** This data is not actually displayed anywhere in the client app, but does allow editors to search for locations by Borden Number.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true" width="600"/>
 </p>
 
----
 <br>
 
 ### Content
@@ -132,9 +137,12 @@ Body content for the location sidebar.
 
 > **NOTE**: Some older entries may appear to have a larger font-size for the first paragraph when viewing in the rich-text editor. This is left-over from an earlier design and can be ignored.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true" width="960" />
 </p>
+
+<br>
 
 Many of the locations have a specially formatted blockquote. To use this quote format:
 
@@ -142,13 +150,13 @@ Many of the locations have a specially formatted blockquote. To use this quote f
 2. Apply blockquote formatting by selecting both quote and source, then opening the editor's "Formats" dropdown menu and selecting "Blockquote"
 3. If the quote is attributed, select the attribution and this time select "Blockquote Citation" from the "Formats" dropdown menu.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true" width="480" alt="Demonstration of how to style a blockquote"/>
 <br>
 <em>Using the rich text field to create a styled blockquote.</em>
 </p>
 
----
 <br>
 
 ### Location
@@ -159,6 +167,7 @@ Many of the locations have a specially formatted blockquote. To use this quote f
 
 The `Location` is a required field, along with `Title` & `Category`. Enter a street address or city name, latitude & longitude coordinates, or drag the marker to the desired location.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/map-drag-drop.gif?raw=true" width="640" alt="Demonstration of how to manually reposition the location marker."/>
 <br>
@@ -167,7 +176,6 @@ The `Location` is a required field, along with `Title` & `Category`. Enter a str
 
 > **NOTE**: Editors manually typing in coordinates will run into problems with an over-aggressive autocomplete for coordinates. It is highly recommended to copy-and-paste in properly formatted coordinates
 
----
 <br>
 
 ### Active Dates
@@ -189,6 +197,7 @@ There are a number of fields associated with setting & configuring the dates for
 
 Whether to show the location date in the sidebar & timeline of the client app. Also controls whether the other date fields are shown in the editor.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true" width="447" />
 </p>
@@ -211,6 +220,7 @@ If one of the date periods is selected, any custom date display data will be ign
 
 See also: [`Custom Date Range`](#custom-date-range), [`Custom Range Display`](#custom-range-display)
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true" width="960" />
 </p>
@@ -232,6 +242,7 @@ Set a custom date range for this entry.
 
 See also: [`Custom Range Display`](#custom-range-display), [`Preset Period(s)`](#preset-periods)
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true" width="960" />
 </p>
@@ -251,11 +262,11 @@ Set custom date text in the sidebar for this entry.
 
 See also: [`Custom Date Range`](#custom-date-range), [`Preset Period(s)`](#preset-periods)
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true" width="960" />
 </p>
 
----
 <br>
 
 ### Featured Image
@@ -270,11 +281,11 @@ Set a featured header image for the sidebar.
 * Images larger than 425x295 and/or with a different aspect ratio will be resized and cropped to fit.
 * A decorative cutout is applied to the bottom edge of the image, so make sure there is no crucial information in the bottom corners of the image.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true" width="959" />
 </p>
 
----
 <br>
 
 ### Gallery
@@ -285,6 +296,7 @@ Set a featured header image for the sidebar.
 
 The `Gallery` is a repeater field, allowing the selection and configuration of multiple gallery items. Items are visible as a preview slideshow of thumbnails in the sidebar which - when clicked - opens a fullscreen image gallery view, allowing users to navigate through the full gallery.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true" width="874" />
 </p>
@@ -307,11 +319,11 @@ Each `Gallery` item has the following fields:
 
 `Title/Caption` and `Attribution` are simple text fields, and are only visible in the gallery view.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true" width="1020" />
 </p>
 
----
 <br>
 
 ### Artifacts
@@ -344,12 +356,11 @@ Unlike the `Gallery`:
 
 `Title` and `Description` are simple text fields, and are only visible in the gallery view.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true" width="1020" />
 </p>
 
-
----
 <br>
 
 ### Audio
@@ -377,7 +388,6 @@ Each `Audio` item has the following fields:
 
 `Attribution` is only displayed in the sidebar view.
 
----
 <br>
 
 ### Video
@@ -403,7 +413,6 @@ Each `Video` item has the following fields:
 
 `Title` and `Attribution` are only displayed in the sidebar view. If `Title` is omitted, the filename of the `Video File` will be used instead.
 
----
 <br>
 
 ### Related Points
@@ -425,9 +434,9 @@ Each `Related Points` item has the following fields:
 
 `Description` will show beneath the Location's title in the sidebar.
 
+<br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true" width="1008" />
 </p>
 
----
 <br>
