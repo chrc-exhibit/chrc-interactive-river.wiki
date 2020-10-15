@@ -6,7 +6,7 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" /></a>
 <br>
 <em>Screenshot of the CHRC River Client, with a location selected.</em>
 </p>
@@ -46,7 +46,7 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title.jpg?raw=true" width="677" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title.jpg?raw=true" width="677" /></a>
 <br>
 <em>Location title input and output.</em>
 </p>
@@ -67,7 +67,7 @@ Along with the `Title`, there is an optional `Formatted Title` for advanced user
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title_formatted.jpg?raw=true" width="763" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title_formatted.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/title_formatted.jpg?raw=true" width="763" /></a>
 <br>
 <em>An example of using a non-breaking space (`&nbsp;`) to prevent an awkward line break.</em>
 </p>
@@ -84,7 +84,7 @@ An optional subtitle.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/subtitle.jpg?raw=true" width="677" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/subtitle.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/subtitle.jpg?raw=true" width="677" /></a>
 <br>
 <em>The location Subtitle actually appears above the title.</em>
 </p>
@@ -107,7 +107,7 @@ As well as determining the location's icon on the map, the selected category's t
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true" width="677" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true" width="677" /></a>
 <br>
 <em>Location category shows in the sidebar and determines the location's map icon.</em>
 </p>
@@ -126,7 +126,7 @@ For archaeological sites, enter the site's Borden Number.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true" width="600"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true" width="600"/></a>
 <br>
 <em>The Borden Number is only for use in the CMS.</em>
 </p>
@@ -145,7 +145,7 @@ Body content for the location sidebar.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true" width="960" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true" width="960" /></a>
 <br>
 <em>Body content as seen in the editor (left) and the sidebar (right).</em>
 </p>
@@ -160,7 +160,7 @@ Many of the locations have a specially formatted blockquote. To use this quote f
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true" width="480" alt="Demonstration of how to style a blockquote"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true" width="480" alt="Demonstration of how to style a blockquote"/></a>
 <br>
 <em>Using the rich text field to create a styled blockquote.</em>
 </p>
@@ -177,7 +177,7 @@ The `Location` is a required field, along with `Title` & `Category`. Enter a str
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/map-drag-drop.gif?raw=true" width="640" alt="Demonstration of how to manually reposition the location marker."/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/map-drag-drop.gif?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/map-drag-drop.gif?raw=true" width="640" alt="Demonstration of how to manually reposition the location marker."/></a>
 <br>
 <em>Manually repositioning the location marker.</em>
 </p>
@@ -188,7 +188,7 @@ The `Location` is a required field, along with `Title` & `Category`. Enter a str
 
 ### Active Dates
 
-A location's date period/range will show in the sidebar as well highlight a section of the timeline.
+A location's date period/range will show in the sidebar as well as highlight a section of the timeline.
 
 There are a number of fields associated with setting & configuring the dates for a given location:
 
@@ -207,7 +207,7 @@ Whether to show the location date in the sidebar & timeline of the client app.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true" width="447" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true" width="447" /></a>
 <br>
 <em>The Show Dates toggle also controls whether the other date fields are shown in the editor.</em>
 </p>
@@ -232,7 +232,7 @@ See also: [`Custom Date Range`](#custom-date-range), [`Custom Range Display`](#c
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true" width="960" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true" width="960" /></a>
 <br>
 <em>The Preset Periods add special information in the sidebar, and are specially marked in the timeline.</em>
 </p>
@@ -256,7 +256,7 @@ See also: [`Custom Range Display`](#custom-range-display), [`Preset Period(s)`](
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true" width="960" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true" width="960" /></a>
 <br>
 <em>Custom Date Range as displayed in the sidebar and timeline.</em>
 </p>
@@ -278,7 +278,7 @@ See also: [`Custom Date Range`](#custom-date-range), [`Preset Period(s)`](#prese
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true" width="960" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true" width="960" /></a>
 <br>
 <em>Custom Range Display</em>
 </p>
@@ -301,7 +301,7 @@ Set a featured header image for the sidebar.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true" width="959" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true" width="959" /></a>
 <br>
 <em>Featured Image</em>
 </p>
@@ -318,7 +318,7 @@ The `Gallery` is a repeater field, allowing the selection and configuration of m
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true" width="874" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true" width="874" /></a>
 <br>
 <em>Gallery & thumbnail preview.</em>
 </p>
@@ -343,7 +343,7 @@ Each `Gallery` item has the following fields:
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true" width="1020" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true" width="1020" /></a>
 <br>
 <em>Gallery items as they show in the sidebar and gallery view.</em>
 </p>
@@ -384,7 +384,7 @@ Unlike the `Gallery`:
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true" width="1020" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true" width="1020" /></a>
 <br>
 <em>Artifact items as they show in the sidebar and artifact gallery view.</em>
 </p>
@@ -468,7 +468,7 @@ Each `Related Points` item has the following fields:
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true" width="1008" />
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true" width="1008" /></a>
 <br>
 <em>Related Points.</em>
 </p>
