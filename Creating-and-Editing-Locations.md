@@ -7,6 +7,8 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/full-screen-location-min.jpg?raw=true" width="658" />
+<br>
+<em>Screenshot of the CHRC River Client, with a location selected.</em>
 </p>
 
 <br>
@@ -106,6 +108,8 @@ As well as determining the location's icon on the map, the selected category's t
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/category.jpg?raw=true" width="677" />
+<br>
+<em>Location category shows in the sidebar and determines the location's map icon.</em>
 </p>
 
 <br>
@@ -123,6 +127,8 @@ For archaeological sites, enter the site's Borden Number.
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/borden.jpg?raw=true" width="600"/>
+<br>
+<em>The Borden Number is only for use in the CMS.</em>
 </p>
 
 <br>
@@ -140,6 +146,8 @@ Body content for the location sidebar.
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/content.jpg?raw=true" width="960" />
+<br>
+<em>Body content as seen in the editor (left) and the sidebar (right).</em>
 </p>
 
 <br>
@@ -195,11 +203,13 @@ There are a number of fields associated with setting & configuring the dates for
 | ---------- | -------- |
 | toggle     | no       |
 
-Whether to show the location date in the sidebar & timeline of the client app. Also controls whether the other date fields are shown in the editor.
+Whether to show the location date in the sidebar & timeline of the client app.
 
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/date_toggle.png?raw=true" width="447" />
+<br>
+<em>The Show Dates toggle also controls whether the other date fields are shown in the editor.</em>
 </p>
 
 <br>
@@ -223,6 +233,8 @@ See also: [`Custom Date Range`](#custom-date-range), [`Custom Range Display`](#c
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/preset-periods.jpg?raw=true" width="960" />
+<br>
+<em>The Preset Periods add special information in the sidebar, and are specially marked in the timeline.</em>
 </p>
 
 <br>
@@ -245,6 +257,8 @@ See also: [`Custom Range Display`](#custom-range-display), [`Preset Period(s)`](
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range.jpg?raw=true" width="960" />
+<br>
+<em>Custom Date Range as displayed in the sidebar and timeline.</em>
 </p>
 
 <br>
@@ -265,6 +279,8 @@ See also: [`Custom Date Range`](#custom-date-range), [`Preset Period(s)`](#prese
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/custom-range-display.jpg?raw=true" width="960" />
+<br>
+<em>Custom Range Display</em>
 </p>
 
 <br>
@@ -281,9 +297,13 @@ Set a featured header image for the sidebar.
 * Images larger than 425x295 and/or with a different aspect ratio will be resized and cropped to fit.
 * A decorative cutout is applied to the bottom edge of the image, so make sure there is no crucial information in the bottom corners of the image.
 
+> **NOTE**: If the image requires cropping, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/featured-image.jpg?raw=true" width="959" />
+<br>
+<em>Featured Image</em>
 </p>
 
 <br>
@@ -299,6 +319,8 @@ The `Gallery` is a repeater field, allowing the selection and configuration of m
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery.jpg?raw=true" width="874" />
+<br>
+<em>Gallery & thumbnail preview.</em>
 </p>
 
 Each `Gallery` item has the following fields:
@@ -315,13 +337,15 @@ Each `Gallery` item has the following fields:
 * The gallery view allows for zooming and panning very large images (eg. 1920x1080 pixels and larger), but be mindful that larger image files will take longer to download and load when using the client app. 
 * A 425x200 pixel thumbnail will be automatically generated for the sidebar.
 
-> **NOTE**: For the generated thumbnail, a focal point can be configured on any image asset through the [Asset Manager](./fieldtypes/#setting-a-focal-point).
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
 
 `Title/Caption` and `Attribution` are simple text fields, and are only visible in the gallery view.
 
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/gallery-fields.jpg?raw=true" width="1020" />
+<br>
+<em>Gallery items as they show in the sidebar and gallery view.</em>
 </p>
 
 <br>
@@ -350,15 +374,19 @@ Much like the `Gallery`:
 * The gallery view allows for zooming and panning very large images (eg. 1920x1080 pixels and larger), but be mindful that larger image files will take longer to download and load when using the client app. 
 * A 425x200 pixel thumbnail will be automatically generated for the sidebar.
 
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+
 Unlike the `Gallery`:
 
-* The `Artifacts` gallery view has a white background instead of black, and artifact images are expected to have either white or tranparent backgrounds.
+* The `Artifacts` gallery view has a white background instead of black, and artifact images are expected to have either white or transparent backgrounds.
 
 `Title` and `Description` are simple text fields, and are only visible in the gallery view.
 
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/artifacts-fields.jpg?raw=true" width="1020" />
+<br>
+<em>Artifact items as they show in the sidebar and artifact gallery view.</em>
 </p>
 
 <br>
@@ -383,6 +411,8 @@ Each `Audio` item has the following fields:
 `Audio File` is the actual audio file of the item. MP3 is the preferred format for balancing quality and file size. Audio items that do not have an audio file will be ignored.
 
 `Thumbnail` is a 425x200 pixel image that shows in the sidebar. If the image chosen has different dimensions, it will be cropped and scaled to fit.
+
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
 
 `Title` shows in the sidebar as well as the audio player. If `Title` is omitted, the filename of the `Audio File` will be used instead.
 
@@ -411,6 +441,8 @@ Each `Video` item has the following fields:
 
 `Thumbnail` is a 425x200 pixel image that shows in the sidebar. If the image chosen has different dimensions, it will be cropped and scaled to fit.
 
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+
 `Title` and `Attribution` are only displayed in the sidebar view. If `Title` is omitted, the filename of the `Video File` will be used instead.
 
 <br>
@@ -437,6 +469,8 @@ Each `Related Points` item has the following fields:
 <br>
 <p align="center">
 <img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/related.jpg?raw=true" width="1008" />
+<br>
+<em>Related Points.</em>
 </p>
 
 <br>
