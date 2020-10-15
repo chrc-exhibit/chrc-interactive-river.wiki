@@ -297,7 +297,7 @@ Set a featured header image for the sidebar.
 * Images larger than 425x295 and/or with a different aspect ratio will be resized and cropped to fit.
 * A decorative cutout is applied to the bottom edge of the image, so make sure there is no crucial information in the bottom corners of the image.
 
-> **NOTE**: If the image requires cropping, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+> **NOTE**: If the image requires cropping, a [focal point can be configured on any image asset](./Fieldtypes-Guide/#setting-a-focal-point) through the asset manager.
 
 <br>
 <p align="center">
@@ -337,7 +337,7 @@ Each `Gallery` item has the following fields:
 * The gallery view allows for zooming and panning very large images (eg. 1920x1080 pixels and larger), but be mindful that larger image files will take longer to download and load when using the client app. 
 * A 425x200 pixel thumbnail will be automatically generated for the sidebar.
 
-> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./Fieldtypes-Guide/#setting-a-focal-point) through the asset manager.
 
 `Title/Caption` and `Attribution` are simple text fields, and are only visible in the gallery view.
 
@@ -374,7 +374,7 @@ Much like the `Gallery`:
 * The gallery view allows for zooming and panning very large images (eg. 1920x1080 pixels and larger), but be mindful that larger image files will take longer to download and load when using the client app. 
 * A 425x200 pixel thumbnail will be automatically generated for the sidebar.
 
-> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./Fieldtypes-Guide/#setting-a-focal-point) through the asset manager.
 
 Unlike the `Gallery`:
 
@@ -412,7 +412,7 @@ Each `Audio` item has the following fields:
 
 `Thumbnail` is a 425x200 pixel image that shows in the sidebar. If the image chosen has different dimensions, it will be cropped and scaled to fit.
 
-> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./Fieldtypes-Guide/#setting-a-focal-point) through the asset manager.
 
 `Title` shows in the sidebar as well as the audio player. If `Title` is omitted, the filename of the `Audio File` will be used instead.
 
@@ -441,7 +441,7 @@ Each `Video` item has the following fields:
 
 `Thumbnail` is a 425x200 pixel image that shows in the sidebar. If the image chosen has different dimensions, it will be cropped and scaled to fit.
 
-> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./fieldtypes/#setting-a-focal-point) through the asset manager.
+> **NOTE**: For the generated thumbnail, a [focal point can be configured on any image asset](./Fieldtypes-Guide/#setting-a-focal-point) through the asset manager.
 
 `Title` and `Attribution` are only displayed in the sidebar view. If `Title` is omitted, the filename of the `Video File` will be used instead.
 
