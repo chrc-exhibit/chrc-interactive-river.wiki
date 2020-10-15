@@ -90,7 +90,40 @@ The rich text field allows you to easily create styled and properly formatted HT
 
 ## Asset
 
-> TODO
+The Asset field allows you to add an upload assets (image, audio, video, or document) to an entry using the CMS's asset manager.
+
+The asset manager is quite powerful, featuring folders for organizing assets, search, filtering, and list- and thumbnail-views.
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg" width="929"/>
+<br>
+<em>Left: an empty asset field. Right: the asset field with an image selected.</em>
+</p>
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-picker.jpg" width="960"/>
+<br>
+<em>The asset manager.</em>
+</p>
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg" width="960"/>
+<br>
+<em>The asset selection process [jpg].</em>
+</p>
+
+<br>
+<p align="center">
+<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.gif" width="640"/>
+<br>
+<em>The asset selection process [gif].</em>
+</p>
+
+
+
 
 ### Setting a focal point
 
