@@ -38,7 +38,7 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 | Input Type | Required |
 | ---------- | -------- |
-| plain text | yes      |
+| [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | yes      |
 
 `Title` is a required field, along with `Location` & `Category`.
 
@@ -55,8 +55,8 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 
 | Sub-field   | Input Type | Required |
 | ----------- | ---------- | -------- |
-| `On/Off`    | toggle     | no       |
-| `HTML text` | plain text | no       |
+| `On/Off`    | [toggle](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#toggle) | no       |
+| `HTML text` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 Along with the `Title`, there is an optional `Formatted Title` for advanced users. This field allows you to directly enter the exact HTML for the title in the sidebar.
 
@@ -76,7 +76,7 @@ Along with the `Title`, there is an optional `Formatted Title` for advanced user
 
 | Input Type | Required |
 | ---------- | -------- |
-| plain text | no       |
+| [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 An optional subtitle.
 
@@ -116,7 +116,7 @@ As well as determining the location's icon on the map, the selected category's t
 
 | Input Type | Required |
 | ---------- | -------- |
-| plain text | no       |
+| [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 For archaeological sites, enter the site's Borden Number.
 
@@ -135,7 +135,7 @@ For archaeological sites, enter the site's Borden Number.
 
 | Input Type | Required |
 | ---------- | -------- |
-| rich text  | no       |
+| [rich text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#rich-text) | no       |
 
 Body content for the location sidebar.
 
@@ -199,7 +199,7 @@ There are a number of fields associated with setting & configuring the dates for
 
 | Input Type | Required |
 | ---------- | -------- |
-| toggle     | no       |
+| [toggle](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#toggle) | no       |
 
 Whether to show the location date in the sidebar & timeline of the client app.
 
@@ -265,7 +265,7 @@ See also: [`Custom Range Display`](#custom-range-display), [`Preset Period(s)`](
 
 | Input Type | Required |
 | ---------- | -------- |
-| plain text | no       |
+| [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 Set custom date text in the sidebar for this entry.
 
@@ -287,7 +287,7 @@ See also: [`Custom Date Range`](#custom-date-range), [`Preset Period(s)`](#prese
 
 | Input Type  | Required |
 | ----------- | -------- |
-| image asset | no       |
+| [image asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | no       |
 
 Set a featured header image for the sidebar. 
 
@@ -310,7 +310,7 @@ Set a featured header image for the sidebar.
 
 | Input Type | Required |
 | ---------- | -------- |
-| repeater   | no       |
+| [repeater](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#repeater)   | no       |
 
 The `Gallery` is a repeater field, allowing the selection and configuration of multiple gallery items. Items are visible as a preview slideshow of thumbnails in the sidebar which - when clicked - opens a fullscreen image gallery view, allowing users to navigate through the full gallery.
 
@@ -325,9 +325,9 @@ Each `Gallery` item has the following fields:
 
 | Sub-field       | Input Type  | Required |
 | --------------- | ----------- | -------- |
-| `Image File`    | image asset | yes      |
-| `Title/Caption` | plain text  | no       |
-| `Attribution`   | plain text  | no       |
+| `Image File`    | [image asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Title/Caption` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
+| `Attribution`   | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 `Image File` is the full-size image for the gallery item. 
 
@@ -352,7 +352,7 @@ Each `Gallery` item has the following fields:
 
 | Input Type | Required |
 | ---------- | -------- |
-| repeater   | no       |
+| [repeater](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#repeater)   | no       |
 
 `Artifacts` is a repeater field for a gallery of artifacts, allowing the selection and configuration of multiple artifact gallery items. Items are visible as a preview slideshow of thumbnails in the sidebar which - when clicked - opens a fullscreen image gallery view, allowing users to navigate through the full gallery.
 
@@ -360,9 +360,9 @@ Each `Artifacts` item has the following fields:
 
 | Sub-field     | Input Type  | Required |
 | ------------- | ----------- | -------- |
-| `Image`       | image asset | yes      |
-| `Title`       | plain text  | no       |
-| `Description` | plain text  | no       |
+| `Image`       | [image asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Title`       | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
+| `Description` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 `Image` is the full-size image for the gallery item. 
 
@@ -393,7 +393,7 @@ Unlike the `Gallery`:
 
 | Input Type | Required |
 | ---------- | -------- |
-| repeater   | no       |
+| [repeater](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#repeater)   | no       |
 
 `Audio` is a repeater field for attaching audio recordings to a location. Unlike `Gallery` and `Artifacts`, `Audio` items are not aggregated in the sidebar; instead each item shows its title, attribution, and thumbnail in the sidebar. When clicked, an audio player will open at the top of the sidebar and begin playing the audio file.
 
@@ -401,10 +401,10 @@ Each `Audio` item has the following fields:
 
 | Sub-field     | Input Type  | Required |
 | ------------- | ----------- | -------- |
-| `Audio File`  | audio asset | yes      |
-| `Thumbnail`   | image asset | yes      |
-| `Title`       | plain text  | no       |
-| `Attribution` | plain text  | no       |
+| `Audio File`  | [audio asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Thumbnail`   | [image asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Title`       | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
+| `Attribution` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 `Audio File` is the actual audio file of the item. MP3 is the preferred format for balancing quality and file size. Audio items that do not have an audio file will be ignored.
 
@@ -422,7 +422,7 @@ Each `Audio` item has the following fields:
 
 | Input Type | Required |
 | ---------- | -------- |
-| repeater   | no       |
+| [repeater](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#repeater)   | no       |
 
 `Video` is a repeater field for attaching video recordings to a location. Like `Audio`, `Video` items are not aggregated in the sidebar; instead each item shows its title, attribution, and thumbnail in the sidebar. When clicked, a fullscreen video player will begin playing the video file.
 
@@ -430,10 +430,10 @@ Each `Video` item has the following fields:
 
 | Sub-field     | Input Type  | Required |
 | ------------- | ----------- | -------- |
-| `Video File`  | video asset | yes      |
-| `Thumbnail`   | image asset | yes      |
-| `Title`       | plain text  | no       |
-| `Attribution` | plain text  | no       |
+| `Video File`  | [video asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Thumbnail`   | [image asset](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#asset) | yes      |
+| `Title`       | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
+| `Attribution` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 `Video File` is the actual video file of the item. MP4 is the preferred format for balancing quality and file size, and should aim to be 1280x720 pixels (720p). Video items that do not have an video file will be ignored.
 
@@ -449,7 +449,7 @@ Each `Video` item has the following fields:
 
 | Input Type | Required |
 | ---------- | -------- |
-| repeater   | no       |
+| [repeater](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes#repeater)   | no       |
 
 `Related Points` is a repeater field for related locations. Each related location will show its title and associated category icon, along with an optional (but recommended) description of the relationship between the two locations. When the icon is clicked, the map will recenter on the related location, and that location's marker will start a highlight animation.
 
@@ -458,7 +458,7 @@ Each `Related Points` item has the following fields:
 | Sub-field     | Input Type   | Required |
 | ------------- | ------------ | -------- |
 | `Location`    | linked entry | yes      |
-| `Description` | plain text   | no       |
+| `Description` | [plain text](https://github.com/chrc-exhibit/chrc-interactive-river/wiki/Fieldtypes-Guide#plain-text) | no       |
 
 `Location` is a link to the related Location in the CMS database.
 
