@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Table of Contents
 - [Using a non-touchscreen device](#using-a-non-touchscreen-device)
 - [Troubleshooting](#troubleshooting)
