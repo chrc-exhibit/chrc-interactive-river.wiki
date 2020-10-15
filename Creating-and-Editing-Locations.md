@@ -31,7 +31,6 @@ Each Location will show on the map as a marker which, when clicked, will open a 
 - [Video](#video)
 - [Related Points](#related-points)
 
----
 <br>
 
 ### Title
