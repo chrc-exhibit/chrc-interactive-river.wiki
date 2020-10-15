@@ -20,8 +20,6 @@ The Interactive River CMS uses several different fieldtypes to help gather and f
 	- [Setting a focal point](#setting-a-focal-point)
 - [Repeater](#repeater)
 
-
----
 <br>
 
 ## Plain text
