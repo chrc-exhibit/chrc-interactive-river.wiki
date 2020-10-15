@@ -1,5 +1,3 @@
-<h1>Fieldtypes</h1>
-
 The Interactive River CMS uses several different fieldtypes to help gather and format data for the client application.
 
 <br>
