@@ -90,6 +90,8 @@ The Asset field allows you to add an upload assets (image, audio, video, or docu
 
 The asset manager is quite powerful, featuring folders for organizing assets, search, filtering, and list- and thumbnail-views.
 
+> **NOTE:** Most of the asset fields used in the Interactive River CMS are pre-filtered to a certain kind of asset, either images, audio, or video.
+
 <br>
 <p align="center">
 <a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg" width="929"/></a>
