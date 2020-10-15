@@ -34,14 +34,14 @@ For larger values, the multi-line text field can be resized by clicking and drag
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text.jpg" width="460">
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text.jpg" width="460"></a>
 <br>
 <em>A single-line plain text field.</em>
 </p>
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text-multi.jpg" width="460">
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text-multi.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/plain-text-multi.jpg" width="460"></a>
 <br>
 <em>A multi-line plain text field</em>
 </p>
@@ -62,7 +62,7 @@ By default, the field has either an "On" or "Off" label next to the switch, but 
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg" width="672" alt="Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label.">
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/toggle.jpg" width="672" alt="Examples of the toggle field in its <code>Off</code> and <code>On</code> states, as well with a custom label."></a>
 <br>
 <em>Left: off/<code>false</code> state. Center: on/<code>true</code> state. Right: custom label example</em>
 </p>
@@ -75,7 +75,7 @@ The rich text field allows you to easily create styled and properly formatted HT
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/rich-blockquote.gif" width="480" alt="Demonstration of how to style a blockquote"/></a>
 <br>
 <em>Using the rich text field to create a styled blockquote.</em>
 </p>
@@ -96,34 +96,31 @@ The asset manager is quite powerful, featuring folders for organizing assets, se
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg" width="929"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-field.jpg" width="929"/></a>
 <br>
 <em>Left: an empty asset field. Right: the asset field with an image selected.</em>
 </p>
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-picker.jpg" width="960"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-picker.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-picker.jpg" width="960"/></a>
 <br>
 <em>The asset manager.</em>
 </p>
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg" width="960"/>
-<br>
-<em>The asset selection process [jpg].</em>
-</p>
-
-<br>
-<p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.gif" width="640"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.gif?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.gif" width="640"/></a>
 <br>
 <em>The asset selection process [gif].</em>
 </p>
 
-
-
+<br>
+<p align="center">
+<img src="<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg?raw=true">/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/asset-select.jpg" width="960"/></a>
+<br>
+<em>The asset selection process [jpg].</em>
+</p>
 
 ### Setting a focal point
 
@@ -137,7 +134,7 @@ By default, the image will be cropped around its center, but in the event that t
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/focal-point.gif" width="480" alt="Setting a focal point in the Asset Manager (gif)"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/focal-point.gif?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/focal-point.gif" width="480" alt="Setting a focal point in the Asset Manager (gif)"/></a>
 <br>
 <em>Setting a focal point on a selected image asset.</em>
 </p>
@@ -152,14 +149,14 @@ Each item can have several sub-fields, and items can be reordered if necessary.
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-new.jpg" width="932"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-new.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-new.jpg" width="932"/></a>
 <br>
 <em>Left: an empty repeater field. Right: the layout of a repeater field item, showing sub-fields & item controls.</em>
 </p>
 
 <br>
 <p align="center">
-<img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-reorder.jpg" width="930"/>
+<a href="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-reorder.jpg?raw=true"><img src="/chrc-exhibit/chrc-interactive-river/blob/main/wiki-assets/repeater-reorder.jpg" width="930"/></a>
 <br>
 <em>Left: a repeater field with 2 items, both collapsed. Right: the repeater field in "reorder" mode.</em>
 </p>
